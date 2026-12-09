@@ -11,5 +11,4 @@ PostgreSQL · DBeaver · Tableau
 - **Dashboard:** Interactive KPI cards, campaign rankings, performance trends, scatter plots, and dynamic metric selection with filters.
 
 ### Results
-- [SQL Script](marketing_performance_analysis.sql)
 - [Interactive Tableau Dashboard](https://public.tableau.com/views/MarketingPerformanceDashboard_17958240135470/MarketingPerformanceDashboard?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)
